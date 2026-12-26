@@ -1,0 +1,115 @@
+{
+  "schema_version": "0.1",
+  "as_of": "2026-12-26",
+  "sources": [
+    {
+      "id": "EV-BARROS-REALTYFORGE",
+      "repository": "https://github.com/Apotheosys1982/barros-realtyforge",
+      "ref": "v0.1.0-rc.1",
+      "path": "BLACKBOX.md",
+      "url": "https://github.com/Apotheosys1982/barros-realtyforge/blob/v0.1.0-rc.1/BLACKBOX.md",
+      "blob_sha1": "961d0623295efca93d311a5ccb6875cedeb776a7",
+      "classification": "published project receipt inspected; original reported scope retained; no independent behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-CLAIMSFORGE",
+      "repository": "https://github.com/Apotheosys1982/barros-claimsforge",
+      "ref": "v0.6.0",
+      "path": "BLACKBOX.md",
+      "url": "https://github.com/Apotheosys1982/barros-claimsforge/blob/v0.6.0/BLACKBOX.md",
+      "blob_sha1": "2ae06d92569ccbbe2849187db4abd72375290985",
+      "classification": "published project receipt inspected; original reported scope retained; no independent behavioral replay"
+    },
+    {
+      "id": "EV-LEX-4I",
+      "repository": "https://github.com/Apotheosys1982/lex-4i",
+      "ref": "v0.2.0-rc.2",
+      "path": "docs/surface/BLACKBOX.json",
+      "url": "https://github.com/Apotheosys1982/lex-4i/blob/v0.2.0-rc.2/docs/surface/BLACKBOX.json",
+      "blob_sha1": "038d120719ef0b46bf2a6e4c4af2fd28011b00e2",
+      "classification": "published project receipt inspected; original reported scope retained; no independent behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-FIELDNOTE",
+      "repository": "https://github.com/Apotheosys1982/barros-fieldnote",
+      "ref": "v0.2.1-rc.19",
+      "path": "docs/surface/BLACKBOX.json",
+      "url": "https://github.com/Apotheosys1982/barros-fieldnote/blob/v0.2.1-rc.19/docs/surface/BLACKBOX.json",
+      "blob_sha1": "9173d16165a17c4acf1d6e217a1938ff3902ff34",
+      "classification": "published project receipt inspected; original reported scope retained; no independent behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-COGNITIONFORGE",
+      "repository": "https://github.com/Apotheosys1982/barros-cognitionforge",
+      "ref": "v0.1.0-rc.10",
+      "path": "BLACKBOX.md",
+      "url": "https://github.com/Apotheosys1982/barros-cognitionforge/blob/v0.1.0-rc.10/BLACKBOX.md",
+      "blob_sha1": "f5c5d57374c094029c708aa93990a54b22bfe011",
+      "classification": "published project receipt inspected; original reported scope retained; no independent behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-INTERVENTION-LEDGER",
+      "repository": "https://github.com/Apotheosys1982/barros-intervention-ledger",
+      "ref": "v1.3.2",
+      "path": "BLACKBOX.md",
+      "url": "https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.3.2/BLACKBOX.md",
+      "blob_sha1": "6fcccdd0d67827cf5e17e9f4a49a1797d7c08c78",
+      "classification": "published project receipt inspected; original reported scope retained; no independent behavioral replay"
+    },
+    {
+      "id": "EV-VOICEFORGE",
+      "repository": "https://github.com/Apotheosys1982/voiceforge",
+      "ref": "v0.2.1",
+      "path": "docs/surface/BLACKBOX.json",
+      "url": "https://github.com/Apotheosys1982/voiceforge/blob/v0.2.1/docs/surface/BLACKBOX.json",
+      "blob_sha1": "eb9b7a9433c865cebea199677ece57faad41833b",
+      "classification": "published project receipt inspected; original reported scope retained; no independent behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-MICROFORGE",
+      "repository": "https://github.com/Apotheosys1982/barros-microforge",
+      "ref": "v0.2.0-rc.2",
+      "path": "docs/surface/BLACKBOX.json",
+      "url": "https://github.com/Apotheosys1982/barros-microforge/blob/v0.2.0-rc.2/docs/surface/BLACKBOX.json",
+      "blob_sha1": "f9314e5efbde8089a1282ecc84a07fd00ec41bcf",
+      "classification": "published project receipt inspected; original reported scope retained; no independent behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-SURFACE",
+      "repository": "https://github.com/Apotheosys1982/barros-surface",
+      "ref": "v0.1.0",
+      "path": "BLACKBOX.md",
+      "url": "https://github.com/Apotheosys1982/barros-surface/blob/v0.1.0/BLACKBOX.md",
+      "blob_sha1": "473b1b21cca1295d7bb3370df23ad489cb022b27",
+      "classification": "published project receipt inspected; original reported scope retained; no independent behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-COMPILERFORGE",
+      "repository": "https://github.com/Apotheosys1982/barros-compilerforge",
+      "ref": "main",
+      "path": "BLACKBOX.json",
+      "url": "https://github.com/Apotheosys1982/barros-compilerforge/blob/main/BLACKBOX.json",
+      "blob_sha1": "f452857eecf92f1b5192990ae835c4274f7cb67f",
+      "classification": "published project receipt inspected; original reported scope retained; no independent behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-REMOTE-GATEWAY",
+      "repository": "https://github.com/Apotheosys1982/barros-remote-gateway",
+      "ref": "v0.1.0-rc.5",
+      "path": "docs/surface/BLACKBOX.json",
+      "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/v0.1.0-rc.5/docs/surface/BLACKBOX.json",
+      "blob_sha1": "8e90fddda42dced836cb89c403b1eb7e22ba5270",
+      "classification": "published project receipt inspected; original reported scope retained; no independent behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-MOTIONFORGE",
+      "repository": "https://github.com/Apotheosys1982/barros-motionforge",
+      "ref": "v0.3.0",
+      "path": "BLACKBOX.json",
+      "url": "https://github.com/Apotheosys1982/barros-motionforge/blob/v0.3.0/BLACKBOX.json",
+      "blob_sha1": "eadbba513255086beeb6ebcb078283ebad225f29",
+      "classification": "published project receipt inspected; original reported scope retained; no independent behavioral replay"
+    }
+  ],
+  "notes": "Blob SHAs identify the inspected public source file. A release receipt states reported qualification; this Genesis does not rerun project tests."
+}

@@ -1,0 +1,15 @@
+{
+  "status": "local_genesis_documentation_checks_passed",
+  "files_before_manifest_and_report": 32,
+  "local_markdown_links": 43,
+  "public_portfolio_rows": 24,
+  "competency_rows": 16,
+  "public_evidence_rows": 12,
+  "badge_checks": {
+    "svg_parse": 3,
+    "accessible_label": 3,
+    "external_shields_endpoints": "403 from verifier; no external badge installed"
+  },
+  "confidentiality": "Reviewed staged text and links; automated checks rejected email addresses, known token patterns, private repo names and local paths; no credentials, private evidence, private archives or license included.",
+  "post_publication": "Verify public visibility and fresh recovery after commit; see publication receipt."
+}

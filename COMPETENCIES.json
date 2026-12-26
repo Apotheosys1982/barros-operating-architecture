@@ -1,0 +1,184 @@
+{
+  "schema_version": "0.1",
+  "status": "preliminary_genesis",
+  "as_of": "2026-12-26",
+  "evidence_register": "evidence/SOURCES.json",
+  "classification_guide": "evidence/README.md",
+  "records": [
+    {
+      "id": "C01",
+      "domain": "Human direction",
+      "claim": "Strategic specifications, architecture decisions, acceptance and correction of agent outputs",
+      "evidence_class": "public_project_receipt",
+      "evidence": [
+        "EV-BARROS-INTERVENTION-LEDGER"
+      ],
+      "limitations": "Published intervention reconstruction; not proof all work happened unaided."
+    },
+    {
+      "id": "C02",
+      "domain": "Agent orchestration",
+      "claim": "Cooperative executive, workspace and procedural registry with deterministic authority; model proposals subject to validation.",
+      "evidence_class": "public_project_receipt",
+      "evidence": [
+        "EV-BARROS-COGNITIONFORGE",
+        "EV-BARROS-MICROFORGE"
+      ],
+      "limitations": "Model-free and replay tests distinct from live inference; no unrestricted autonomy."
+    },
+    {
+      "id": "C03",
+      "domain": "Business process engineering",
+      "claim": "Transaction intake, reconciliations, exception routing, separate human-confirmed effects and source-linked records.",
+      "evidence_class": "public_project_receipt",
+      "evidence": [
+        "EV-BARROS-CLAIMSFORGE",
+        "EV-BARROS-REALTYFORGE"
+      ],
+      "limitations": "Synthetic evaluation; no real customer or live ERP integration established."
+    },
+    {
+      "id": "C04",
+      "domain": "Document and institutional intelligence",
+      "claim": "OCR, source-linked chronology, draft review, document production and evidence governance.",
+      "evidence_class": "public_project_receipt",
+      "evidence": [
+        "EV-LEX-4I",
+        "EV-BARROS-CLAIMSFORGE"
+      ],
+      "limitations": "Synthetic or redacted; no legal conclusions, e-filing, client records or licensed practice."
+    },
+    {
+      "id": "C05",
+      "domain": "Browser-local and local computing",
+      "claim": "Browser-first intelligence with optional on-device inference; native workstation under operator control.",
+      "evidence_class": "public_project_receipt",
+      "evidence": [
+        "EV-BARROS-FIELDNOTE",
+        "EV-BARROS-MICROFORGE",
+        "EV-VOICEFORGE"
+      ],
+      "limitations": "Current public tour and guide checks don't establish new physical-device or fresh model qualification."
+    },
+    {
+      "id": "C06",
+      "domain": "Engineering governance",
+      "claim": "Regression capture, preventative policy, source/build checks, recovery and documented acceptance.",
+      "evidence_class": "public_project_receipt",
+      "evidence": [
+        "EV-BARROS-INTERVENTION-LEDGER",
+        "EV-BARROS-SURFACE",
+        "EV-BARROS-CLAIMSFORGE"
+      ],
+      "limitations": "Per-release qualifiers only; no ecosystem-wide certification."
+    },
+    {
+      "id": "C07",
+      "domain": "User experience",
+      "claim": "Reusable UI design tokens, responsive layouts, review patterns and bounded interface composition.",
+      "evidence_class": "public_project_receipt",
+      "evidence": [
+        "EV-BARROS-SURFACE",
+        "EV-BARROS-REALTYFORGE"
+      ],
+      "limitations": "Individual contrast checks and viewport widths are not full accessibility certification."
+    },
+    {
+      "id": "C08",
+      "domain": "Spatial and simulation",
+      "claim": "Interactive browser scenes, rendering, rig articulation, movement and diagnostics.",
+      "evidence_class": "public_project_receipt",
+      "evidence": [
+        "EV-BARROS-MOTIONFORGE",
+        "https://github.com/Apotheosys1982/barros-spatial"
+      ],
+      "limitations": "No physical model or clinical performance validation claimed."
+    },
+    {
+      "id": "C09",
+      "domain": "Systems research",
+      "claim": "Versioned upstream observations, reusable compiler procedures and pre-registered experiments.",
+      "evidence_class": "public_project_receipt",
+      "evidence": [
+        "EV-BARROS-COMPILERFORGE"
+      ],
+      "limitations": "Research only; no Blood build, compiler or benchmark qualified."
+    },
+    {
+      "id": "C10",
+      "domain": "Enterprise operations",
+      "claim": "More than twenty years of customer and business operations: insurance claims, customer support, billing, scheduling, CRM/ERP reconciliation, EDI-related order review and documentation.",
+      "evidence_class": "operator_professional_record",
+      "evidence": [
+        "docs/PROFESSIONAL-BACKGROUND.md"
+      ],
+      "limitations": "Résumé-derived professional experience not independently verified by public source."
+    },
+    {
+      "id": "C11",
+      "domain": "Workforce enablement",
+      "claim": "Employee mentoring and technical instruction at GEICO, ATN and Charter Spectrum; transferable AI adoption and process training.",
+      "evidence_class": "operator_professional_record",
+      "evidence": [
+        "docs/PROFESSIONAL-BACKGROUND.md"
+      ],
+      "limitations": "No formal teaching credential or enterprise-wide AI rollout claimed."
+    },
+    {
+      "id": "C12",
+      "domain": "AI-assisted operational improvement",
+      "claim": "Repeatable Copilot-assisted investigation, synthesis, triage and correspondence; contribution to a reported team backlog reduction from approximately 75 cases to fewer than 10.",
+      "evidence_class": "operator_professional_record",
+      "evidence": [
+        "docs/PROFESSIONAL-BACKGROUND.md"
+      ],
+      "limitations": "Team outcome; no independently measured individual time savings or production software claims."
+    },
+    {
+      "id": "C13",
+      "domain": "Commercial execution",
+      "claim": "CareerForge coordinates prospect discovery, duplicate checks, strategic review, tailored documents, authorized submission and transmission verification.",
+      "evidence_class": "sanitized_operator_workflow",
+      "evidence": [
+        "workflows/COMMERCIAL-EXECUTION.md"
+      ],
+      "limitations": "No private correspondence; transmissions are not revenue or customer acquisition."
+    },
+    {
+      "id": "C14",
+      "domain": "Adversarial and administrative intelligence",
+      "claim": "Self-directed research, structured counterarguments, chronologies, evidence preservation and administrative document workflows.",
+      "evidence_class": "sanitized_operator_workflow",
+      "evidence": [
+        "docs/PROFESSIONAL-BACKGROUND.md",
+        "EV-LEX-4I"
+      ],
+      "limitations": "No matter identifiers, confidential evidence, substantive legal outcomes or attorney status."
+    },
+    {
+      "id": "C15",
+      "domain": "API and connector engineering",
+      "claim": "Structured integrations, registered operations, controlled permissions and separation of model output from effects.",
+      "evidence_class": "public_project_receipt",
+      "evidence": [
+        "EV-BARROS-REMOTE-GATEWAY",
+        "EV-BARROS-COGNITIONFORGE",
+        "EV-VOICEFORGE"
+      ],
+      "limitations": "Named client systems require engagement-specific access and testing."
+    },
+    {
+      "id": "C16",
+      "domain": "Remote and mobile-directed operations",
+      "claim": "Mobile and browser-facing workflows, source provenance, delegated execution and remote operator control.",
+      "evidence_class": "public_project_receipt",
+      "evidence": [
+        "EV-VOICEFORGE",
+        "EV-BARROS-FIELDNOTE",
+        "EV-BARROS-REMOTE-GATEWAY"
+      ],
+      "limitations": "Public tours are not private access; measured mobile workflow and concurrency qualification deferred."
+    }
+  ],
+  "notes": "Delineate public receipts, professional history reported in canonical résumé, sanitized operating practice and unqualified research. This registry is not a credential or full audited career history."
+}

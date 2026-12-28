@@ -21,3 +21,7 @@
 
 - Updated advisory network to include authenticated Z.ai and DeepSeek browser workspaces, with the historical guest and unavailable-session evidence retained privately. Access verification is distinct from actual council response, rehydration or model qualification.
 - No account identifiers, session URLs, private data, credentials, new software or deployments published.
+
+## December 28, 2026 — three-provider council continuity
+
+- Authenticated DeepSeek and Z.ai GLM-5.4 each delivered a substantive same-packet advisory response followed by an incremental correction. Explicitly preserve the initial confusion of four frameworks with four individual seats; corrected output distinguishes HoloTrio, Suits Council, BARROS Operational Council and Technical Industry Panel. Existing Gemini evidence retained. Scoped conversational qualification only, not factual verification, API integration, permanent model memory, or business outcomes.

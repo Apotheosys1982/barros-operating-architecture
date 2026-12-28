@@ -691,7 +691,7 @@
     },
     {
       "workstream_id": "N13",
-      "scope": "Model-independent advisory-context preservation, one fresh-session recovery demonstrated; other provider continuity unqualified.",
+      "scope": "Model-independent advisory-context preservation, fresh-chat bootstrap and same-chat correction demonstrated for three providers at framework level; repeated independent recovery on newly added providers and lasting native memory remain unqualified.",
       "competencies": [
         "C21",
         "C01",

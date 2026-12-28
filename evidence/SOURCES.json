@@ -1,6 +1,6 @@
 {
-  "schema_version": "0.1",
-  "as_of": "2026-12-26",
+  "schema_version": "0.2",
+  "as_of": "2026-12-28",
   "sources": [
     {
       "id": "EV-BARROS-REALTYFORGE",
@@ -109,6 +109,69 @@
       "url": "https://github.com/Apotheosys1982/barros-motionforge/blob/v0.3.0/BLACKBOX.json",
       "blob_sha1": "eadbba513255086beeb6ebcb078283ebad225f29",
       "classification": "published project receipt inspected; original reported scope retained; no independent behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-WORKFORGE",
+      "repository": "https://github.com/Apotheosys1982/barros-workforge",
+      "ref": "v0.1.0-preview.3",
+      "path": "RELEASE-NOTES.md",
+      "url": "https://github.com/Apotheosys1982/barros-workforge/blob/v0.1.0-preview.3/RELEASE-NOTES.md",
+      "blob_sha1": "2073b88ee080e47ca8bb354af3f34f106914810f",
+      "classification": "published source inspected December 28; no independent full behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-INTERVENTION-LEDGER-V142",
+      "repository": "https://github.com/Apotheosys1982/barros-intervention-ledger",
+      "ref": "v1.4.2",
+      "path": "docs/WORKFORGE.md",
+      "url": "https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.2/docs/WORKFORGE.md",
+      "blob_sha1": "bc50c47b554ec411acdc148d07052cdc3aee0ad4",
+      "classification": "published source inspected December 28; no independent full behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-FIELDNOTE-RC20",
+      "repository": "https://github.com/Apotheosys1982/barros-fieldnote",
+      "ref": "v0.2.1-rc.20",
+      "path": "README.md",
+      "url": "https://github.com/Apotheosys1982/barros-fieldnote/blob/v0.2.1-rc.20/README.md",
+      "blob_sha1": "c5d598843974a3709da8696a86e2fd32a9fcf0c5",
+      "classification": "published source inspected December 28; no independent full behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-RENDERFORGE",
+      "repository": "https://github.com/Apotheosys1982/barros-renderforge",
+      "ref": "main",
+      "path": "BLACKBOX.json",
+      "url": "https://github.com/Apotheosys1982/barros-renderforge/blob/main/BLACKBOX.json",
+      "blob_sha1": "4ee99ec9cb7ce73c6d58cb95739ed39499696229",
+      "classification": "published source inspected December 28; no independent full behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-REPLAYFORGE",
+      "repository": "https://github.com/Apotheosys1982/barros-replayforge",
+      "ref": "main",
+      "path": "BLACKBOX.json",
+      "url": "https://github.com/Apotheosys1982/barros-replayforge/blob/main/BLACKBOX.json",
+      "blob_sha1": "e2a5bcfd3a737a2826cdb9ba3f3e51126f1c6e7c",
+      "classification": "published source inspected December 28; no independent full behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-WORLDFORGE",
+      "repository": "https://github.com/Apotheosys1982/barros-worldforge",
+      "ref": "main",
+      "path": "BLACKBOX.json",
+      "url": "https://github.com/Apotheosys1982/barros-worldforge/blob/main/BLACKBOX.json",
+      "blob_sha1": "baccbd9f6d2be3bb6ba5998638fe29d6744226eb",
+      "classification": "published source inspected December 28; no independent full behavioral replay"
+    },
+    {
+      "id": "EV-BARROS-LIGHTFORGE",
+      "repository": "https://github.com/Apotheosys1982/barros-lightforge",
+      "ref": "main",
+      "path": "BLACKBOX.json",
+      "url": "https://github.com/Apotheosys1982/barros-lightforge/blob/main/BLACKBOX.json",
+      "blob_sha1": "dac84f22ab631e9a88e5d9d1c89a701374a68932",
+      "classification": "published source inspected December 28; no independent full behavioral replay"
     }
   ],
   "notes": "Blob SHAs identify the inspected public source file. A release receipt states reported qualification; this Genesis does not rerun project tests."

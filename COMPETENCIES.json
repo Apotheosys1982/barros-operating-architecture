@@ -1,7 +1,7 @@
 {
-  "schema_version": "0.1",
-  "status": "preliminary_genesis",
-  "as_of": "2026-12-26",
+  "schema_version": "0.2",
+  "status": "documentary_refresh",
+  "as_of": "2026-12-28",
   "evidence_register": "evidence/SOURCES.json",
   "classification_guide": "evidence/README.md",
   "records": [
@@ -178,6 +178,32 @@
         "EV-BARROS-REMOTE-GATEWAY"
       ],
       "limitations": "Public tours are not private access; measured mobile workflow and concurrency qualification deferred."
+    },
+    {
+      "id": "C17",
+      "domain": "Applied AI instruction and workflow transfer",
+      "claim": "WorkForge Preview 3 presents 40 worked methodology cases, configurable projects and portable dashboard exports; practical learner exercise with explicit prompting, context, harness, graph and verification.",
+      "evidence_class": "public_project_receipt",
+      "evidence": [
+        "EV-BARROS-WORKFORGE",
+        "EV-BARROS-INTERVENTION-LEDGER-V142"
+      ],
+      "limitations": "Public release evidence and one independent AI operator trial; not a measured human proficiency outcome, accreditation, or paid training adoption."
+    },
+    {
+      "id": "C18",
+      "domain": "Architectural inheritance and reusable computation",
+      "claim": "Documented separate rendering, atmospheric, optical and deterministic replay owners with explicit contracts, plus reuse of shared intelligence and presentation components.",
+      "evidence_class": "public_project_receipt",
+      "evidence": [
+        "EV-BARROS-RENDERFORGE",
+        "EV-BARROS-REPLAYFORGE",
+        "EV-BARROS-WORLDFORGE",
+        "EV-BARROS-LIGHTFORGE",
+        "EV-BARROS-COGNITIONFORGE",
+        "EV-BARROS-SURFACE"
+      ],
+      "limitations": "Per-component scoped evidence; actual cross-consumer reuse must be verified. No universal output or performance assertion."
     }
   ],
   "notes": "Delineate public receipts, professional history reported in canonical résumé, sanitized operating practice and unqualified research. This registry is not a credential or full audited career history."

@@ -3,7 +3,7 @@
 [![Genesis v0.0.1](assets/badges/genesis.svg)](CHANGELOG.md) [![Public documentation](assets/badges/status.svg)](ROADMAP.md) [![Independent qualification pending](assets/badges/review.svg)](verification/ACCEPTANCE.md)
 
 **Human-directed AI engineering and commercial operations**  
-John P. Barros III · December 26, 2026 · Genesis v0.0.1
+John P. Barros III · Genesis December 26, 2026 · portfolio refreshed December 28, 2026
 
 BARROS is a portfolio of applications, reusable intelligence and an operating method for translating business problems into reviewable, recoverable software and governed workflows. This repository is the public entry point, not a consolidated executable application.
 
@@ -23,6 +23,9 @@ The two execution channels are deliberately distinct. TERMINUS handles authorize
 
 ## Selected applications
 
+Three commercial engagement models: paid AI implementation and integration, workforce enablement, and continuing fractional AI operations. The shared architecture supports the work without requiring every buyer to adopt every component.
+
+- [WorkForge](https://barros-workforge.netlify.app/): practical AI operator development with configurable synthetic dashboard projects, exercises and standalone exports. Preview 3; human learner outcomes remain unqualified.
 - [RealtyForge](https://barros-realtyforge.netlify.app/): transaction coordination, source-linked dates, document review and conflicts. Synthetic single-profile evaluation.
 - [ClaimsForge](https://barros-claimsforge.netlify.app/): synthetic order discrepancies, OCR, a separate review and approval path.
 - [CognitionForge](https://github.com/Apotheosys1982/barros-cognitionforge): reusable cooperative intelligence runtime; proprietary, public inspection only.
@@ -30,10 +33,10 @@ The two execution channels are deliberately distinct. TERMINUS handles authorize
 - [Engineering Intervention Ledger](https://barros-intervention-ledger.netlify.app/): traceable engineering judgments and corrective procedures.
 - [BARROS Surface](https://barros-surface.netlify.app/): reusable presentation standard and review patterns.
 
-See the [full public inventory](PORTFOLIO.json). Public release receipts are source-linked, not repeated qualification by this repository. No external endorsement, institutional integration, customer outcome or autonomous general intelligence is implied.
+See the [current 30-public-repository inventory](PORTFOLIO.json) and [readable portfolio](docs/PORTFOLIO.md). The [December 26 Genesis snapshot](https://github.com/Apotheosys1982/barros-operating-architecture/tree/81d2e98dd1444d38d18aa25d0e69a2bc9088ac96) remains immutable in history. Public release receipts are source-linked, not repeated qualification by this repository. No external endorsement, institutional integration, customer outcome or autonomous general intelligence is implied.
 
 ## Genesis disposition
 
 The initial repository establishes the public identity, preliminary registries, evidence classification, governance, operating workflows and a bounded handoff. Authentic screenshots, detailed architecture diagrams, measured resource/concurrency qualification, a formal release and briefing deployment are deferred to a separately authorized engineering phase. No sensitive records are included. Publication is not an additional license grant.
 
-[Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [BLACKBOX](BLACKBOX.json)
+[Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Genesis BLACKBOX](BLACKBOX.json) · [December 28 documentary receipt](verification/PORTFOLIO-2026-12-28.json)

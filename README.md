@@ -46,3 +46,7 @@ See the [current 30-public-repository inventory](PORTFOLIO.json) and [readable p
 The initial repository establishes the public identity, preliminary registries, evidence classification, governance, operating workflows and a bounded handoff. Authentic screenshots, detailed architecture diagrams, measured resource/concurrency qualification, a formal release and briefing deployment are deferred to a separately authorized engineering phase. No sensitive records are included. Publication is not an additional license grant.
 
 [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Genesis BLACKBOX](BLACKBOX.json) · [December 28 documentary receipt](verification/PORTFOLIO-2026-12-28.json)
+
+### Advisory access update — December 28, 2026
+
+Authenticated browser access to Gemini, Z.ai and DeepSeek is now documented. Only Gemini has undergone the scoped council rehydration trial; GLM has a historical guest response, and authenticated council qualification for GLM and DeepSeek remains open. See [architecture and authority](ARCHITECTURE.md). No provider is granted access to confidential material or independent execution authority.

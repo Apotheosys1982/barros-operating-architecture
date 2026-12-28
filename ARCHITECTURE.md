@@ -10,7 +10,7 @@ flowchart TB
   M --> T[TERMINUS · commercial / admin / research / acceptance]
   M --> C[Codex · authorized engineering]
   T <--> I[Terminus Intelligence · operator-owned institutional memory]
-  T <--> A[Gemini and GLM · advisory perspectives only]
+  T <--> A[Gemini · Z.ai GLM · DeepSeek · advisory perspectives only]
   T <--> B[GitHub · private agent coordination and evidence]
   C <--> B
   B --> L[Intervention Ledger · correction and verification]
@@ -37,7 +37,7 @@ Arrows denote human-governed direction, review and handoffs unless specific code
 | Mission Control | Strategy, research, simulated Council and technical panel, work orders and independent comparative review; no external endorsement. |
 | TERMINUS | CareerForge, commercial execution, document production, administrative research, authorized Genesis, documentary custody, independent operator-level acceptance, external model coordination and continuity. Codex owns software changes. |
 | Terminus Intelligence | Operator-owned private institutional archive, versioned directives, portfolio/work registers, four council frameworks, portable context and advisory outputs; historical coverage expanding. No hidden or unrestricted model access. |
-| Advisory network | Gemini: scoped fresh-session rehydration and context-delta trial verified. GLM: historical guest response preserved, full advisory trial blocked when model unavailable. Replaceable advisers, not execution agents or factual verification by consensus. |
+| Advisory network | Gemini: scoped fresh-session rehydration and context-delta trial verified. Z.ai GLM and DeepSeek: authenticated browser workspaces observed December 28, 2026; GLM historical guest response preserved, but authenticated council execution and rehydration for both remain unqualified. Replaceable advisers, not execution agents or factual verification by consensus; no API integration or permanent access claimed. |
 | Codex | Engineering, implementation, debugging, source qualification and technical releases under authorized scope. |
 | Shared Agent Board | Private versioned evidence, issue coordination, independent reviews and handoffs; separate source custody and no inherent operational authority. |
 | Engineering Intervention Ledger | Released v1.4.2 contains 136 records, eight studies, 32 procedures and 29 standards; main source additionally contains EIL-137 (137 records). Correction → reusable procedure → verification. |

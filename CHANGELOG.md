@@ -16,3 +16,8 @@
 - Added preliminary public portfolio inventory, evidence-linked competency categories and professional summary.
 - Documented roles, governance, skill specifications, commercial and engineering work patterns, recovery and deferred Codex handoff.
 - No new application functionality or independent portfolio test replay. No new license grant.
+
+## December 28, 2026 — advisory access update
+
+- Updated advisory network to include authenticated Z.ai and DeepSeek browser workspaces, with the historical guest and unavailable-session evidence retained privately. Access verification is distinct from actual council response, rehydration or model qualification.
+- No account identifiers, session URLs, private data, credentials, new software or deployments published.

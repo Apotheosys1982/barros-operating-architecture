@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.2",
+  "schema_version": "0.3",
   "as_of": "2026-12-28",
   "sources": [
     {
@@ -172,7 +172,52 @@
       "url": "https://github.com/Apotheosys1982/barros-lightforge/blob/main/BLACKBOX.json",
       "blob_sha1": "dac84f22ab631e9a88e5d9d1c89a701374a68932",
       "classification": "published source inspected December 28; no independent full behavioral replay"
+    },
+    {
+      "id": "EV-SANITIZED-CONFIDENTIAL-CUSTODY",
+      "repository": "https://github.com/Apotheosys1982/barros-operating-architecture",
+      "ref": "main",
+      "path": "evidence/SANITIZED-IMPLEMENTATION.md",
+      "url": "https://github.com/Apotheosys1982/barros-operating-architecture/blob/main/evidence/SANITIZED-IMPLEMENTATION.md",
+      "blob_sha1": "c2e3a107258d9dcfa417ec13c0622c9a89cbcfd8",
+      "classification": "sanitized summary of inspected confidential custody closure; underlying receipt held separately"
+    },
+    {
+      "id": "EV-SANITIZED-OPERATIONAL-RECEIVING",
+      "repository": "https://github.com/Apotheosys1982/barros-operating-architecture",
+      "ref": "main",
+      "path": "evidence/SANITIZED-IMPLEMENTATION.md",
+      "url": "https://github.com/Apotheosys1982/barros-operating-architecture/blob/main/evidence/SANITIZED-IMPLEMENTATION.md",
+      "blob_sha1": "c2e3a107258d9dcfa417ec13c0622c9a89cbcfd8",
+      "classification": "sanitized summary of inspected actual local receiving supplement; not rerun"
+    },
+    {
+      "id": "EV-SANITIZED-ADVISORY-CONTINUITY",
+      "repository": "https://github.com/Apotheosys1982/barros-operating-architecture",
+      "ref": "main",
+      "path": "evidence/SANITIZED-IMPLEMENTATION.md",
+      "url": "https://github.com/Apotheosys1982/barros-operating-architecture/blob/main/evidence/SANITIZED-IMPLEMENTATION.md",
+      "blob_sha1": "c2e3a107258d9dcfa417ec13c0622c9a89cbcfd8",
+      "classification": "sanitized operating evidence; scoped observed fresh rehydration"
+    },
+    {
+      "id": "EV-SANITIZED-DOCUMENT-PRODUCTION",
+      "repository": "https://github.com/Apotheosys1982/barros-operating-architecture",
+      "ref": "main",
+      "path": "evidence/SANITIZED-IMPLEMENTATION.md",
+      "url": "https://github.com/Apotheosys1982/barros-operating-architecture/blob/main/evidence/SANITIZED-IMPLEMENTATION.md",
+      "blob_sha1": "c2e3a107258d9dcfa417ec13c0622c9a89cbcfd8",
+      "classification": "sanitized professional workflow, historical and scoped receipts"
+    },
+    {
+      "id": "EV-BARROS-WORKFORGE-PREVIEW5",
+      "repository": "https://github.com/Apotheosys1982/barros-workforge",
+      "ref": "ca6a47d905f13e39f31ef805618b9f7590286412",
+      "path": "verification/playground/ACCEPTANCE.md",
+      "url": "https://github.com/Apotheosys1982/barros-workforge/blob/ca6a47d905f13e39f31ef805618b9f7590286412/verification/playground/ACCEPTANCE.md",
+      "blob_sha1": "14c76e1e0381207f7d68d24993da8602bd628746",
+      "classification": "candidate engineering matrix, distinct from later independent AI-operator findings and production 4.1"
     }
   ],
-  "notes": "Blob SHAs identify the inspected public source file. A release receipt states reported qualification; this Genesis does not rerun project tests."
+  "notes": "Blob SHAs identify the inspected public source file. A release receipt states reported qualification; this Genesis does not rerun project tests. Sanitized receipt summaries are public-derived descriptions of restricted or operator evidence; the SHA identifies only the sanitized summary, not source records or independently reproducible confidential evidence."
 }

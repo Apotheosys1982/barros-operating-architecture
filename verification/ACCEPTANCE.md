@@ -8,3 +8,6 @@
 - Distinguish Genesis completion, independent engineering acceptance, actual deployment and implementation.
 
 See [BLACKBOX](../BLACKBOX.json). Public portfolio tests were read, not rerun. Later independent acceptance and public briefing qualification remain pending.
+
+## Cumulative assessment gate
+See [assessment procedure](../governance/ASSESSMENT.md) and [coverage](../evidence/COVERAGE.json). Reject omitted material workstreams, unjustified competency escalation and unsourced comparative claims. A successful structural check is not independent runtime qualification. Preserve actual private receipt metadata within authorized custody; public evidence only sanctioned sanitized summaries.

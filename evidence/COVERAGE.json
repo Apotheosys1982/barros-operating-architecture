@@ -1,0 +1,753 @@
+{
+  "schema_version": "1.0",
+  "work_order": "BRS-OPERATING-ARCHITECTURE-RECONCILIATION-003",
+  "as_of": "2026-12-28",
+  "scope": "public portfolio plus sanitized professional workstreams; authorized internal assessments must reconcile separately controlled full register. No private repository names or access links.",
+  "public_count": 30,
+  "non_repository_workstreams": 15,
+  "competency_count": 22,
+  "rows": [
+    {
+      "workstream_id": "R:barros-operating-architecture",
+      "repository": "barros-operating-architecture",
+      "visibility": "public",
+      "category": "Executive governance and institutional memory",
+      "competencies": [
+        "C01",
+        "C06",
+        "C13",
+        "C18"
+      ],
+      "status": "documentary_governance",
+      "claim_basis": "evidence_bounded",
+      "scope": "Canonical public documentary entry point, roles, portfolio and evidence; not a single executable.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-operating-architecture/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-intervention-ledger",
+      "repository": "barros-intervention-ledger",
+      "visibility": "public",
+      "category": "Executive governance and institutional memory",
+      "competencies": [
+        "C01",
+        "C06",
+        "C18"
+      ],
+      "status": "published_and_current_source_receipts",
+      "claim_basis": "evidence_bounded",
+      "scope": "v1.4.2 release 136 records; current source 137 includes EIL-137; do not claim 137 deployed.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-intervention-ledger/blob/8f968231cf830cdc45eafc9e53491afc0d2523aa/data/records.json",
+        "https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.2/BLACKBOX.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:opencode_build_agent",
+      "repository": "opencode_build_agent",
+      "visibility": "public",
+      "category": "AI runtimes, harnesses and agent infrastructure",
+      "competencies": [
+        "C02",
+        "C09"
+      ],
+      "status": "experimental",
+      "claim_basis": "evidence_bounded",
+      "scope": "Exploration of OpenCode CLI agent creation.",
+      "sources": [
+        "https://github.com/Apotheosys1982/opencode_build_agent/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:Terminus-lab-kernel",
+      "repository": "Terminus-lab-kernel",
+      "visibility": "public",
+      "category": "AI runtimes, harnesses and agent infrastructure",
+      "competencies": [
+        "C02",
+        "C09"
+      ],
+      "status": "experimental",
+      "claim_basis": "evidence_bounded",
+      "scope": "Bootstrap kernel; research seed, not a finished system.",
+      "sources": [
+        "https://github.com/Apotheosys1982/Terminus-lab-kernel/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:voiceforge",
+      "repository": "voiceforge",
+      "visibility": "public",
+      "category": "AI runtimes, harnesses and agent infrastructure",
+      "competencies": [
+        "C02",
+        "C05",
+        "C15",
+        "C16"
+      ],
+      "status": "public_project_receipt",
+      "claim_basis": "evidence_bounded",
+      "scope": "Public walkthrough with captured examples; local voice-directed Codex SDK workstation is distinct.",
+      "sources": [
+        "https://github.com/Apotheosys1982/voiceforge/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-cognitionforge",
+      "repository": "barros-cognitionforge",
+      "visibility": "public",
+      "category": "AI runtimes, harnesses and agent infrastructure",
+      "competencies": [
+        "C02",
+        "C06",
+        "C15",
+        "C18"
+      ],
+      "status": "public_project_receipt",
+      "claim_basis": "evidence_bounded",
+      "scope": "rc.10 cooperative runtime and domain procedures, deterministic authority, optional model proposal, public inspection only; 43 runtime and 500 inventory checks reported in scoped records.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-cognitionforge/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-remote-gateway",
+      "repository": "barros-remote-gateway",
+      "visibility": "public",
+      "category": "AI runtimes, harnesses and agent infrastructure",
+      "competencies": [
+        "C15",
+        "C16",
+        "C06"
+      ],
+      "status": "public_project_receipt",
+      "claim_basis": "evidence_bounded",
+      "scope": "Public document sandbox; private navigation disabled.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-remote-gateway/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-microforge",
+      "repository": "barros-microforge",
+      "visibility": "public",
+      "category": "AI runtimes, harnesses and agent infrastructure",
+      "competencies": [
+        "C02",
+        "C05",
+        "C16",
+        "C18"
+      ],
+      "status": "public_project_receipt",
+      "claim_basis": "evidence_bounded",
+      "scope": "rc.2 native macOS operator console, bounded terminal and application lifecycle, separate public briefing; actual host controls excluded from briefing.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-microforge/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:chat-first-surface-shell",
+      "repository": "chat-first-surface-shell",
+      "visibility": "public",
+      "category": "AI runtimes, harnesses and agent infrastructure",
+      "competencies": [
+        "C02",
+        "C07",
+        "C18"
+      ],
+      "status": "public_project_documentation",
+      "claim_basis": "evidence_bounded",
+      "scope": "Browser-native Chatverse assistant, controlled artifacts and source-bound answers.",
+      "sources": [
+        "https://github.com/Apotheosys1982/chat-first-surface-shell/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:lex-4i",
+      "repository": "lex-4i",
+      "visibility": "public",
+      "category": "Business, education and litigation applications",
+      "competencies": [
+        "C04",
+        "C14",
+        "C22"
+      ],
+      "status": "synthetic_evaluation",
+      "claim_basis": "evidence_bounded",
+      "scope": "Public synthetic document review, OCR, chronology and source-linked drafting; no legal submissions.",
+      "sources": [
+        "https://github.com/Apotheosys1982/lex-4i/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-fieldnote",
+      "repository": "barros-fieldnote",
+      "visibility": "public",
+      "category": "Business, education and litigation applications",
+      "competencies": [
+        "C02",
+        "C05",
+        "C11",
+        "C15",
+        "C18"
+      ],
+      "status": "public_project_receipt",
+      "claim_basis": "evidence_bounded",
+      "scope": "rc.20: source-grounded academic navigation, guide-first and optional local inference with explicit size-labelled consent/cache controls; physical-phone qualification remains open.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-fieldnote/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-claimsforge",
+      "repository": "barros-claimsforge",
+      "visibility": "public",
+      "category": "Business, education and litigation applications",
+      "competencies": [
+        "C03",
+        "C04",
+        "C06",
+        "C18"
+      ],
+      "status": "synthetic_evaluation",
+      "claim_basis": "evidence_bounded",
+      "scope": "v0.6.0 synthetic PO review, local OCR, duplicate/discrepancy checks and reviewed approval; 48 tests reported, no live ERP.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-claimsforge/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-realtyforge",
+      "repository": "barros-realtyforge",
+      "visibility": "public",
+      "category": "Business, education and litigation applications",
+      "competencies": [
+        "C03",
+        "C04",
+        "C07",
+        "C18"
+      ],
+      "status": "synthetic_evaluation",
+      "claim_basis": "evidence_bounded",
+      "scope": "rc.1 synthetic document/transaction coordination, evidence-linked dates, conflicts and draft follow-up; local unencrypted single profile and no customer/CRM qualification.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-realtyforge/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-workforge",
+      "repository": "barros-workforge",
+      "visibility": "public",
+      "category": "Business, education and litigation applications",
+      "competencies": [
+        "C11",
+        "C17",
+        "C02",
+        "C18",
+        "C06"
+      ],
+      "status": "independent_AI_operator_scope_partial",
+      "claim_basis": "evidence_bounded",
+      "scope": "Production Preview 4.1; separate Preview 5 evaluation independently sampled, acceptance withheld pending corrections. Independent human learner proficiency remains unqualified.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-workforge/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:elite-ai-landing",
+      "repository": "elite-ai-landing",
+      "visibility": "public",
+      "category": "Frontend and experience architecture",
+      "competencies": [],
+      "status": "inventory_only_unresolved",
+      "claim_basis": "no_positive_claim",
+      "scope": "Repository inventory only; README unavailable.",
+      "sources": [
+        "https://github.com/Apotheosys1982/elite-ai-landing"
+      ],
+      "source_note": "Earlier opening not recovered; membership only."
+    },
+    {
+      "workstream_id": "R:SV2",
+      "repository": "SV2",
+      "visibility": "public",
+      "category": "Frontend and experience architecture",
+      "competencies": [],
+      "status": "inventory_only_unresolved",
+      "claim_basis": "no_positive_claim",
+      "scope": "Historical educational/front-end workstream; README unavailable, inventory-only; exact current purpose and implementation unresolved.",
+      "sources": [
+        "https://github.com/Apotheosys1982/SV2"
+      ],
+      "source_note": "Earlier opening not recovered; membership only."
+    },
+    {
+      "workstream_id": "R:barros-surface",
+      "repository": "barros-surface",
+      "visibility": "public",
+      "category": "Frontend and experience architecture",
+      "competencies": [
+        "C07",
+        "C18",
+        "C06"
+      ],
+      "status": "public_project_receipt",
+      "claim_basis": "evidence_bounded",
+      "scope": "Shared professional UI tokens and review components; gallery evaluates synthetic examples.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-surface/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:solace-arroyo",
+      "repository": "solace-arroyo",
+      "visibility": "public",
+      "category": "Spatial computing and interactive production",
+      "competencies": [
+        "C08",
+        "C07",
+        "C18"
+      ],
+      "status": "public_project_documentation",
+      "claim_basis": "evidence_bounded",
+      "scope": "Interactive residential visualization.",
+      "sources": [
+        "https://github.com/Apotheosys1982/solace-arroyo/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:whiteout-beyond-the-ridge",
+      "repository": "whiteout-beyond-the-ridge",
+      "visibility": "public",
+      "category": "Spatial computing and interactive production",
+      "competencies": [
+        "C08",
+        "C07"
+      ],
+      "status": "public_project_documentation",
+      "claim_basis": "evidence_bounded",
+      "scope": "Fictional browser-based interactive scene and campaign.",
+      "sources": [
+        "https://github.com/Apotheosys1982/whiteout-beyond-the-ridge/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:frontier-ground",
+      "repository": "frontier-ground",
+      "visibility": "public",
+      "category": "Spatial computing and interactive production",
+      "competencies": [
+        "C08",
+        "C07"
+      ],
+      "status": "public_project_documentation",
+      "claim_basis": "evidence_bounded",
+      "scope": "Interactive cat adventure.",
+      "sources": [
+        "https://github.com/Apotheosys1982/frontier-ground/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:aether-observatory",
+      "repository": "aether-observatory",
+      "visibility": "public",
+      "category": "Spatial computing and interactive production",
+      "competencies": [
+        "C08",
+        "C07"
+      ],
+      "status": "public_project_documentation",
+      "claim_basis": "evidence_bounded",
+      "scope": "Interactive alpine observatory and architectural visualization.",
+      "sources": [
+        "https://github.com/Apotheosys1982/aether-observatory/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:alpine",
+      "repository": "alpine",
+      "visibility": "public",
+      "category": "Spatial computing and interactive production",
+      "competencies": [
+        "C08",
+        "C07"
+      ],
+      "status": "public_project_documentation",
+      "claim_basis": "evidence_bounded",
+      "scope": "Browser-based snowboard experience, movement and replay.",
+      "sources": [
+        "https://github.com/Apotheosys1982/alpine/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-spatial",
+      "repository": "barros-spatial",
+      "visibility": "public",
+      "category": "Spatial computing and interactive production",
+      "competencies": [
+        "C08",
+        "C18",
+        "C06"
+      ],
+      "status": "reported_development_scope",
+      "claim_basis": "evidence_bounded",
+      "scope": "Real-time rendering, scene and character development; archived production packages.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-spatial/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-spatial-agent-kit",
+      "repository": "barros-spatial-agent-kit",
+      "visibility": "public",
+      "category": "Spatial computing and interactive production",
+      "competencies": [
+        "C08",
+        "C18",
+        "C02"
+      ],
+      "status": "public_project_documentation",
+      "claim_basis": "evidence_bounded",
+      "scope": "Agent-readable asset and scene production workflows.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-spatial-agent-kit/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-motionforge",
+      "repository": "barros-motionforge",
+      "visibility": "public",
+      "category": "Spatial computing and interactive production",
+      "competencies": [
+        "C08",
+        "C18"
+      ],
+      "status": "public_project_receipt",
+      "claim_basis": "evidence_bounded",
+      "scope": "Rig articulation, motion and estimated muscle-activation visualization; device acceptance pending.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-motionforge/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-renderforge",
+      "repository": "barros-renderforge",
+      "visibility": "public",
+      "category": "Spatial computing and interactive production",
+      "competencies": [
+        "C08",
+        "C18"
+      ],
+      "status": "public_project_receipt",
+      "claim_basis": "evidence_bounded",
+      "scope": "Reusable bounded native light transport and WebGL2 architectural rendering; matched reference scope only.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-renderforge/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-replayforge",
+      "repository": "barros-replayforge",
+      "visibility": "public",
+      "category": "Spatial computing and interactive production",
+      "competencies": [
+        "C08",
+        "C18",
+        "C06"
+      ],
+      "status": "public_project_receipt",
+      "claim_basis": "evidence_bounded",
+      "scope": "Deterministic fixed-step reconstruction without replaying live effects.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-replayforge/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-worldforge",
+      "repository": "barros-worldforge",
+      "visibility": "public",
+      "category": "Spatial computing and interactive production",
+      "competencies": [
+        "C08",
+        "C18"
+      ],
+      "status": "public_project_receipt",
+      "claim_basis": "evidence_bounded",
+      "scope": "Seeded atmosphere, terrain silhouettes and reversible resource lifetime.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-worldforge/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-lightforge",
+      "repository": "barros-lightforge",
+      "visibility": "public",
+      "category": "Spatial computing and interactive production",
+      "competencies": [
+        "C08",
+        "C18"
+      ],
+      "status": "public_project_receipt",
+      "claim_basis": "evidence_bounded",
+      "scope": "Configurable bounded rendering light effects, optics and sampling budgets.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-lightforge/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    },
+    {
+      "workstream_id": "R:barros-compilerforge",
+      "repository": "barros-compilerforge",
+      "visibility": "public",
+      "category": "Programming language and compiler research",
+      "competencies": [
+        "C09",
+        "C06",
+        "C18"
+      ],
+      "status": "research_documentation_only",
+      "claim_basis": "evidence_bounded",
+      "scope": "Genesis research and agent procedures for compiler engineering; no compiler implementation or benchmark.",
+      "sources": [
+        "https://github.com/Apotheosys1982/barros-compilerforge/blob/main/README.md"
+      ],
+      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+    }
+  ],
+  "non_repository": [
+    {
+      "workstream_id": "N01",
+      "scope": "BioLegend/APN operations; Salesforce/D365, shipping/returns, downstream EDI and Copilot-assisted team backlog improvement",
+      "competencies": [
+        "C03",
+        "C10",
+        "C12"
+      ],
+      "status": "operator_professional_record"
+    },
+    {
+      "workstream_id": "N02",
+      "scope": "PeopleConnect/OmniWatch identity/customer operations and escalation",
+      "competencies": [
+        "C10",
+        "C03"
+      ],
+      "status": "operator_professional_record"
+    },
+    {
+      "workstream_id": "N03",
+      "scope": "Hall's Culligan billing, scheduling, dispatch and account operations",
+      "competencies": [
+        "C10",
+        "C03"
+      ],
+      "status": "operator_professional_record"
+    },
+    {
+      "workstream_id": "N04",
+      "scope": "Sycuan Casino & Resort guest and service operations",
+      "competencies": [
+        "C10"
+      ],
+      "status": "operator_professional_record"
+    },
+    {
+      "workstream_id": "N05",
+      "scope": "Ross / dd's retail operations and public/customer interactions",
+      "competencies": [
+        "C10"
+      ],
+      "status": "operator_professional_record"
+    },
+    {
+      "workstream_id": "N06",
+      "scope": "Charter Spectrum live-call customer operations, technical training and mentoring",
+      "competencies": [
+        "C10",
+        "C11"
+      ],
+      "status": "operator_professional_record"
+    },
+    {
+      "workstream_id": "N07",
+      "scope": "ATN telecommunications sales and employee training",
+      "competencies": [
+        "C10",
+        "C11",
+        "C13"
+      ],
+      "status": "operator_professional_record"
+    },
+    {
+      "workstream_id": "N08",
+      "scope": "GEICO insurance claims, investigations, evidence handling and mentoring",
+      "competencies": [
+        "C10",
+        "C11",
+        "C04"
+      ],
+      "status": "operator_professional_record"
+    },
+    {
+      "workstream_id": "N09",
+      "scope": "CareerForge prospect research, verified transmissions, proposal preparation, application workflow and monitoring",
+      "competencies": [
+        "C01",
+        "C13",
+        "C15"
+      ],
+      "status": "verified_operational_workflow"
+    },
+    {
+      "workstream_id": "N10",
+      "scope": "Independent document production: structured inputs, revisioned searchable PDFs, visual verification, checksum and recovery",
+      "competencies": [
+        "C04",
+        "C14",
+        "C22",
+        "C06"
+      ],
+      "status": "sanitized_operator_workflow"
+    },
+    {
+      "workstream_id": "N11",
+      "scope": "Self-directed administrative and confidential evidence operations; no private matter facts or identifiers.",
+      "competencies": [
+        "C14",
+        "C19",
+        "C20",
+        "C22"
+      ],
+      "status": "private_confidential_operational"
+    },
+    {
+      "workstream_id": "N12",
+      "scope": "Council frameworks, historical macros, context/harness/work-order methodology and inter-agent instruction",
+      "competencies": [
+        "C01",
+        "C02",
+        "C11",
+        "C17",
+        "C21"
+      ],
+      "status": "operator_methodology_and_documented_examples"
+    },
+    {
+      "workstream_id": "N13",
+      "scope": "Model-independent advisory-context preservation, one fresh-session recovery demonstrated; other provider continuity unqualified.",
+      "competencies": [
+        "C21",
+        "C01",
+        "C06"
+      ],
+      "status": "verified_scoped_continuity"
+    },
+    {
+      "workstream_id": "N14",
+      "scope": "Mobile-directed engineering supervision, agent work-order acceptance, technical corrections, and resource-constrained operating practice",
+      "competencies": [
+        "C01",
+        "C06",
+        "C16",
+        "C18"
+      ],
+      "status": "documented_operator_direction"
+    },
+    {
+      "workstream_id": "N15",
+      "scope": "BARROS commercial service offering: implementation, workforce enablement, fractional operations; no proven conversion or revenue",
+      "competencies": [
+        "C13",
+        "C11",
+        "C17"
+      ],
+      "status": "commercial_objectives_and_existing_evidence"
+    }
+  ],
+  "confidential_capability_coverage": [
+    {
+      "id": "S01",
+      "competencies": [
+        "C19",
+        "C20",
+        "C14",
+        "C22"
+      ],
+      "evidence": [
+        "EV-SANITIZED-CONFIDENTIAL-CUSTODY",
+        "EV-SANITIZED-OPERATIONAL-RECEIVING"
+      ],
+      "limitations": "Sanitized summaries only; no case-specific details."
+    },
+    {
+      "id": "S02",
+      "competencies": [
+        "C21",
+        "C01",
+        "C06"
+      ],
+      "evidence": [
+        "EV-SANITIZED-ADVISORY-CONTINUITY"
+      ],
+      "limitations": "Framework-level observed rehydration only."
+    }
+  ],
+  "unresolved": [
+    "elite-ai-landing",
+    "SV2"
+  ],
+  "relationships": [
+    {
+      "from": "C19",
+      "to": "C20",
+      "type": "qualified receiving relation; receipt-reported, local only"
+    },
+    {
+      "from": "C20",
+      "to": "C14",
+      "type": "human-directed operational use, not evidence of legal outcome"
+    },
+    {
+      "from": "C18",
+      "to": "C17",
+      "type": "reported shared implementation, independent sampled candidate behavior with open gates"
+    },
+    {
+      "from": "C01",
+      "to": "C21",
+      "type": "human-governed rehydration and knowledge handoff"
+    },
+    {
+      "from": "C10",
+      "to": "C13",
+      "type": "professional operations experience informing commercial offering"
+    }
+  ]
+}

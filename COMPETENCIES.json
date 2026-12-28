@@ -1,6 +1,6 @@
 {
-  "schema_version": "0.2",
-  "status": "documentary_refresh",
+  "schema_version": "0.3",
+  "status": "cumulative_evidence_reconciliation",
   "as_of": "2026-12-28",
   "evidence_register": "evidence/SOURCES.json",
   "classification_guide": "evidence/README.md",
@@ -147,11 +147,13 @@
     {
       "id": "C14",
       "domain": "Adversarial and administrative intelligence",
-      "claim": "Self-directed research, structured counterarguments, chronologies, evidence preservation and administrative document workflows.",
+      "claim": "Self-directed research, structured counterarguments, chronologies, evidence preservation and administrative document workflows. Distinct connected workstreams include actual confidential custody and local evidence intelligence (C19–C20), not merely a synthetic demo.",
       "evidence_class": "sanitized_operator_workflow",
       "evidence": [
         "docs/PROFESSIONAL-BACKGROUND.md",
-        "EV-LEX-4I"
+        "EV-LEX-4I",
+        "EV-SANITIZED-OPERATIONAL-RECEIVING",
+        "EV-SANITIZED-CONFIDENTIAL-CUSTODY"
       ],
       "limitations": "No matter identifiers, confidential evidence, substantive legal outcomes or attorney status."
     },
@@ -182,13 +184,14 @@
     {
       "id": "C17",
       "domain": "Applied AI instruction and workflow transfer",
-      "claim": "WorkForge Preview 3 presents 40 worked methodology cases, configurable projects and portable dashboard exports; practical learner exercise with explicit prompting, context, harness, graph and verification.",
+      "claim": "WorkForge production Preview 4.1 preserves 40 methodology domains, configurable dashboard projects and executive studio; Preview 5 is a separate integrated Chat and four-application evaluation candidate, independently challenged in synthetic AI-operator trials.",
       "evidence_class": "public_project_receipt",
       "evidence": [
         "EV-BARROS-WORKFORGE",
-        "EV-BARROS-INTERVENTION-LEDGER-V142"
+        "EV-BARROS-INTERVENTION-LEDGER-V142",
+        "EV-BARROS-WORKFORGE-PREVIEW5"
       ],
-      "limitations": "Public release evidence and one independent AI operator trial; not a measured human proficiency outcome, accreditation, or paid training adoption."
+      "limitations": "Independent AI operator trials and scoped software observations only; teaching/observation gaps and fresh OCR, device, inference and human-transfer qualification remain open. Preview 5 is not promoted; no accreditation or paid adoption."
     },
     {
       "id": "C18",
@@ -204,7 +207,50 @@
         "EV-BARROS-SURFACE"
       ],
       "limitations": "Per-component scoped evidence; actual cross-consumer reuse must be verified. No universal output or performance assertion."
+    },
+    {
+      "id": "C19",
+      "domain": "Confidential documentary custody and receiving authority",
+      "claim": "Designed and directed a private evidence custody and separately authorized receiving workflow using authenticated encryption, original-byte preservation, source registries, cryptographic verification and scoped access boundaries.",
+      "evidence_class": "sanitized_confidential_implementation_receipt",
+      "evidence": [
+        "EV-SANITIZED-CONFIDENTIAL-CUSTODY"
+      ],
+      "limitations": "Custody and receiving receipts inspected; no disclosure of source materials, private access routes or keys; no broad security certification."
+    },
+    {
+      "id": "C20",
+      "domain": "Operational confidential evidence-intelligence workstation",
+      "claim": "Directed a local, actual confidential-evidence implementation distinct from synthetic document demos: authorized authenticated decryption and retrieval, independent checksum comparison, source navigation, selected OCR and literal quote checks, structured interview review, denial and session retirement.",
+      "evidence_class": "sanitized_confidential_implementation_receipt",
+      "evidence": [
+        "EV-SANITIZED-OPERATIONAL-RECEIVING",
+        "EV-SANITIZED-CONFIDENTIAL-CUSTODY"
+      ],
+      "limitations": "Local scoped engineering qualification reported in inspected receipt; not independently rerun in this reconciliation. Remote real-data access, physical device, comprehensive OCR accuracy, inference ranking, legal outcomes and customer deployment not qualified."
+    },
+    {
+      "id": "C21",
+      "domain": "Persistent institutional continuity and replaceable advisory models",
+      "claim": "Directed owner-controlled versioned operating knowledge, agent roles, reusable analytical frameworks, independently recovered context packages and recorded advisory corrections; fresh-session rehydration demonstrated for one provider.",
+      "evidence_class": "sanitized_operator_workflow",
+      "evidence": [
+        "EV-SANITIZED-ADVISORY-CONTINUITY"
+      ],
+      "limitations": "Framework-level test only; no permanent provider memory, all-model qualification, unrestricted private access or external execution authority."
+    },
+    {
+      "id": "C22",
+      "domain": "Professional document engineering and reproducible publication",
+      "claim": "Structured and versioned document production, source-linked drafting, searchable PDFs, layout review, checksum validation, preserved source files and independently recoverable outputs in professional and confidential workflows.",
+      "evidence_class": "sanitized_operator_workflow",
+      "evidence": [
+        "EV-SANITIZED-DOCUMENT-PRODUCTION",
+        "EV-LEX-4I",
+        "EV-SANITIZED-OPERATIONAL-RECEIVING"
+      ],
+      "limitations": "Scoped professional workflow documentation; no licensed practice, comprehensive typography certification, undisclosed source documents or legal outcomes."
     }
   ],
-  "notes": "Delineate public receipts, professional history reported in canonical résumé, sanitized operating practice and unqualified research. This registry is not a credential or full audited career history."
+  "notes": "Delineate public receipts, professional history reported in canonical résumé, sanitized operating practice and unqualified research. This registry is not a credential or full audited career history. Mandatory scope reconciliation: governance/ASSESSMENT.md and evidence/COVERAGE.json; a missing material row blocks comprehensive designation. Sanitized non-public receipt summaries are not direct public reproducibility and must not expose private source origins."
 }

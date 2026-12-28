@@ -1,8 +1,8 @@
 {
-  "schema_version": "0.2",
+  "schema_version": "0.3",
   "status": "current_documentary_snapshot",
   "as_of": "2026-12-28",
-  "source": "Authenticated repository listing filtered to public visibility; 30 public repositories, README opening sections retrieved for 28; two inventory-only. Source-reported test scopes retained. Private repositories omitted. Prior Genesis preserved at commit 81d2e98dd1444d38d18aa25d0e69a2bc9088ac96.",
+  "source": "Authenticated repository listing filtered to public visibility; 30 public repositories, README opening sections retrieved for 28; two inventory-only. Source-reported test scopes retained. Private repositories omitted. Prior Genesis preserved at commit 81d2e98dd1444d38d18aa25d0e69a2bc9088ac96. Fresh authenticated membership/visibility reconciled December 28; prior 28/30 README opening status retained. Current candidate and public release states documented separately.",
   "public_repositories": [
     {
       "id": "elite-ai-landing",
@@ -285,7 +285,7 @@
       "repository": "https://github.com/Apotheosys1982/barros-intervention-ledger",
       "visibility": "public_observed",
       "category": "Engineering governance",
-      "scope": "v1.4.2: 136 intervention records, eight case studies, 32 diagnostic procedures and 29 standards; EIL-136 separates functionality from instructional acceptance.",
+      "scope": "Released v1.4.2: 136 records, eight studies, 32 procedures, 29 standards. Current source adds EIL-137 (137 records), separate from released count.",
       "public_demonstration": "https://barros-intervention-ledger.netlify.app/",
       "demonstration_status": "documented in public source; not newly behaviorally replayed",
       "readme": {
@@ -298,6 +298,11 @@
         "url": "https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.2/docs/WORKFORGE.md",
         "git_blob_sha1": "bc50c47b554ec411acdc148d07052cdc3aee0ad4",
         "status": "public source inspected; original reported qualification scope retained"
+      },
+      "current_source": {
+        "ref": "8f968231cf830cdc45eafc9e53491afc0d2523aa",
+        "url": "https://github.com/Apotheosys1982/barros-intervention-ledger/blob/8f968231cf830cdc45eafc9e53491afc0d2523aa/data/records.json",
+        "records": 137
       }
     },
     {
@@ -520,9 +525,9 @@
       "repository": "https://github.com/Apotheosys1982/barros-workforge",
       "visibility": "public_observed",
       "category": "Workforce enablement",
-      "scope": "Preview 3: 40 worked methodology cases, 15 dashboard archetypes, three configurable dashboard types, six guided project cases. Browser-native synthetic instruction; independent human learner proficiency remains open.",
+      "scope": "Production Preview 4.1; Preview 5 candidate separately deployed and independently sampled: actual chat and four synthetic owner applications; promotion withheld, human learner efficacy unqualified.",
       "public_demonstration": "https://barros-workforge.netlify.app/",
-      "demonstration_status": "live Preview 3 trial observed in one cloud Chrome session; no broader learner or device certification",
+      "demonstration_status": "Production 4.1 live independently observed; Preview 5 candidate scopes reviewed, not accepted or promoted.",
       "release_evidence": {
         "ref": "v0.1.0-preview.3",
         "url": "https://github.com/Apotheosys1982/barros-workforge/blob/v0.1.0-preview.3/RELEASE-NOTES.md",
@@ -533,6 +538,11 @@
         "url": "https://github.com/Apotheosys1982/barros-workforge/blob/main/README.md",
         "git_blob_sha1": "4e32c135be22fc295047d92ed4090b28137f8eef",
         "status": "read December 28, 2026 (first 30 lines)"
+      },
+      "candidate_evidence": {
+        "ref": "ca6a47d905f13e39f31ef805618b9f7590286412",
+        "source": "https://github.com/Apotheosys1982/barros-workforge/blob/ca6a47d905f13e39f31ef805618b9f7590286412/verification/playground/ACCEPTANCE.md",
+        "scope": "public engineering matrix; independent review found outstanding material qualification requirements."
       }
     }
   ],

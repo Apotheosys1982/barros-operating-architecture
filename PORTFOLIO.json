@@ -2,7 +2,7 @@
   "schema_version": "0.3",
   "status": "current_documentary_snapshot",
   "as_of": "2026-12-28",
-  "source": "Authenticated repository listing filtered to public visibility; 30 public repositories, README opening sections retrieved for 28; two inventory-only. Source-reported test scopes retained. Private repositories omitted. Prior Genesis preserved at commit 81d2e98dd1444d38d18aa25d0e69a2bc9088ac96. Fresh authenticated membership/visibility reconciled December 28; prior 28/30 README opening status retained. Current candidate and public release states documented separately.",
+  "source": "Fresh authenticated listing reconciled: 30 public of 39 total; all 30 public README openings attempted, 28 recovered, two unavailable; current source receipts retained separately from release qualification. The architecture's own README snapshot predates this commit.",
   "public_repositories": [
     {
       "id": "elite-ai-landing",
@@ -28,7 +28,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/opencode_build_agent/blob/main/README.md",
         "git_blob_sha1": "e2a33585a0db56664516ee38978430119cc2b17d",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": null
     },
@@ -43,7 +43,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/Terminus-lab-kernel/blob/main/README.md",
         "git_blob_sha1": "9957e2e855d468a4e7281732cfe47f8cba9d95f5",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": null
     },
@@ -71,7 +71,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/chat-first-surface-shell/blob/main/README.md",
         "git_blob_sha1": "1aaf9e8da25aa877b6927571a86e2a40c21be810",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": null
     },
@@ -86,7 +86,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/lex-4i/blob/main/README.md",
         "git_blob_sha1": "08092ff61cdf4cffcf58237733fe9656659d99d8",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": {
         "ref": "v0.2.0-rc.2",
@@ -106,7 +106,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/solace-arroyo/blob/main/README.md",
         "git_blob_sha1": "2da1d7b56029f360cdcff6fb6e58dde53d6d57aa",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": null
     },
@@ -121,7 +121,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/whiteout-beyond-the-ridge/blob/main/README.md",
         "git_blob_sha1": "90a266b6a834f7bbe421bab31a9e045a6eadfefb",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": null
     },
@@ -136,7 +136,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/frontier-ground/blob/main/README.md",
         "git_blob_sha1": "b217f2741f4b669d2fb7529943bc267936ade4b7",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": null
     },
@@ -151,7 +151,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/aether-observatory/blob/main/README.md",
         "git_blob_sha1": "d57387802f8840f7e36741fb8a7b1288bae184ee",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": null
     },
@@ -166,7 +166,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/alpine/blob/main/README.md",
         "git_blob_sha1": "a5a7c436dfd70a7ad96ee370d27df34cc5058b41",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": null
     },
@@ -181,7 +181,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-spatial/blob/main/README.md",
         "git_blob_sha1": "8c6fc26fb8895f04d5dfe709ae7f37ab128daf30",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": null
     },
@@ -196,7 +196,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-spatial-agent-kit/blob/main/README.md",
         "git_blob_sha1": "5f6faba5773fd76659bcf6c6314bfdce0d7d1674",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": null
     },
@@ -211,7 +211,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/voiceforge/blob/main/README.md",
         "git_blob_sha1": "93d977949f59eadea43c502bc454b54000083565",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": {
         "ref": "v0.2.1",
@@ -231,7 +231,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-motionforge/blob/main/README.md",
         "git_blob_sha1": "1d72bfb2dec8300edc7e1b330612f43f00a04bfc",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": {
         "ref": "v0.3.0",
@@ -251,7 +251,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-cognitionforge/blob/main/README.md",
         "git_blob_sha1": "dfb5bd257930f7d90c99236dd905de5d5f63e9a9",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": {
         "ref": "v0.1.0-rc.10",
@@ -271,7 +271,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-fieldnote/blob/main/README.md",
         "git_blob_sha1": "c5d598843974a3709da8696a86e2fd32a9fcf0c5",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": {
         "ref": "v0.2.1-rc.20",
@@ -291,7 +291,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-intervention-ledger/blob/main/README.md",
         "git_blob_sha1": "f250feb83cba39cf49d7133c4869a67eb1dce656",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": {
         "ref": "v1.4.2",
@@ -316,7 +316,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-remote-gateway/blob/main/README.md",
         "git_blob_sha1": "1371d8108c6b3a2f306b889f310e57f53f5b472f",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": {
         "ref": "v0.1.0-rc.5",
@@ -336,7 +336,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-claimsforge/blob/main/README.md",
         "git_blob_sha1": "59c09f7bb14d5ee91bb7175e10230774f3b59d78",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": {
         "ref": "v0.6.0",
@@ -356,7 +356,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-compilerforge/blob/main/README.md",
         "git_blob_sha1": "e0c3b15ead03af5d393f373cc1df8bb7f1b4a513",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": {
         "ref": "main (Genesis snapshot)",
@@ -376,7 +376,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-realtyforge/blob/main/README.md",
         "git_blob_sha1": "8a7820bca97a42baa2169e60e019e6cfd4018fdf",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": {
         "ref": "v0.1.0-rc.1",
@@ -396,7 +396,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-microforge/blob/main/README.md",
         "git_blob_sha1": "49899275a50fb0d8e6eb9c97e3498ada0975ec8b",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": {
         "ref": "v0.2.0-rc.2",
@@ -416,7 +416,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-surface/blob/main/README.md",
         "git_blob_sha1": "0f591d158a8c6039b8b2c890af3459dcd314de8a",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "release_evidence": {
         "ref": "v0.1.0",
@@ -436,8 +436,8 @@
       "release_evidence": null,
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-operating-architecture/blob/main/README.md",
-        "git_blob_sha1": "00d95c6d222620b42eb23d7d7d75b736da1d7677",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "git_blob_sha1": "5c25e52322ba9066b6bf3e3fddff0a05fb84e4b5",
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       }
     },
     {
@@ -457,7 +457,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-renderforge/blob/main/README.md",
         "git_blob_sha1": "f44e616bf70a23a169a4f807b9dce9923c8c8eb6",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       }
     },
     {
@@ -477,7 +477,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-replayforge/blob/main/README.md",
         "git_blob_sha1": "0681fb963f6d5398f275cf0a2895cffcd00526a2",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       }
     },
     {
@@ -497,7 +497,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-worldforge/blob/main/README.md",
         "git_blob_sha1": "474613756a8155c7bb8f08807ecb9120a4c91413",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       }
     },
     {
@@ -517,7 +517,7 @@
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-lightforge/blob/main/README.md",
         "git_blob_sha1": "620ac4374eaaf6458f6da27bd66a68dd7aacbc12",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       }
     },
     {
@@ -536,8 +536,8 @@
       },
       "readme": {
         "url": "https://github.com/Apotheosys1982/barros-workforge/blob/main/README.md",
-        "git_blob_sha1": "4e32c135be22fc295047d92ed4090b28137f8eef",
-        "status": "read December 28, 2026 (first 30 lines)"
+        "git_blob_sha1": "b2710d11110746dcf9cc1243ca8e6f48956481e8",
+        "status": "Fresh opening section retrieved December 28 (before final architecture documentation commit where self-referential)."
       },
       "candidate_evidence": {
         "ref": "ca6a47d905f13e39f31ef805618b9f7590286412",

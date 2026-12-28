@@ -21,6 +21,10 @@ Executive direction → Mission Control specification → authorized commercial 
 
 The two execution channels are deliberately distinct. TERMINUS handles authorized commercial and administrative work. Codex handles authorized software engineering. Mission Control supports strategy and independent evaluation. John retains final authority. These are organizational roles, not claims that each link is a software API or automatic integration.
 
+## Current cumulative operating estate
+
+39 repositories reconciled (30 public, 9 private); 37 README openings recovered. Public details are limited to sanctioned summaries. [Current architecture and roles](ARCHITECTURE.md) now explicitly account for Terminus Intelligence, cross-model advisory continuity, private Agent Board coordination, the Intervention Ledger, Docket's separately qualified local receiving, and WorkForge release/candidate distinctions. See the [22-competency register](COMPETENCIES.json) and [coverage gate](governance/ASSESSMENT.md). Repository presence is not proof of executable qualification.
+
 ## Selected applications
 
 Three commercial engagement models: paid AI implementation and integration, workforce enablement, and continuing fractional AI operations. The shared architecture supports the work without requiring every buyer to adopt every component.
@@ -30,7 +34,7 @@ Three commercial engagement models: paid AI implementation and integration, work
 - [ClaimsForge](https://barros-claimsforge.netlify.app/): synthetic order discrepancies, OCR, a separate review and approval path.
 - [CognitionForge](https://github.com/Apotheosys1982/barros-cognitionforge): reusable cooperative intelligence runtime; proprietary, public inspection only.
 - [Fieldnote](https://barros-fieldnote.netlify.app/open.html): academic planning, reviewed records and optional local inference.
-- [Engineering Intervention Ledger](https://barros-intervention-ledger.netlify.app/): traceable engineering judgments and corrective procedures.
+- [Engineering Intervention Ledger](https://barros-intervention-ledger.netlify.app/): traceable engineering judgments and corrective procedures; 136 records in v1.4.2, 137 in current source.
 - [BARROS Surface](https://barros-surface.netlify.app/): reusable presentation standard and review patterns.
 
 Beyond public synthetic demonstrations, separately qualified local confidential evidence receiving and encrypted custody are documented as sanitized skills in the [implementation evidence summary](evidence/SANITIZED-IMPLEMENTATION.md). The [mandatory cumulative assessment standard](governance/ASSESSMENT.md) and [coverage map](evidence/COVERAGE.json) prevent an inventory count from being mistaken for competency coverage.

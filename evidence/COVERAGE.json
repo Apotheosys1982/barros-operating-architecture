@@ -24,7 +24,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-operating-architecture/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "5c25e52322ba9066b6bf3e3fddff0a05fb84e4b5"
     },
     {
       "workstream_id": "R:barros-intervention-ledger",
@@ -43,7 +44,8 @@
         "https://github.com/Apotheosys1982/barros-intervention-ledger/blob/8f968231cf830cdc45eafc9e53491afc0d2523aa/data/records.json",
         "https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.2/BLACKBOX.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "f250feb83cba39cf49d7133c4869a67eb1dce656"
     },
     {
       "workstream_id": "R:opencode_build_agent",
@@ -60,7 +62,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/opencode_build_agent/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "e2a33585a0db56664516ee38978430119cc2b17d"
     },
     {
       "workstream_id": "R:Terminus-lab-kernel",
@@ -77,7 +80,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/Terminus-lab-kernel/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "9957e2e855d468a4e7281732cfe47f8cba9d95f5"
     },
     {
       "workstream_id": "R:voiceforge",
@@ -96,7 +100,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/voiceforge/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "93d977949f59eadea43c502bc454b54000083565"
     },
     {
       "workstream_id": "R:barros-cognitionforge",
@@ -115,7 +120,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-cognitionforge/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "dfb5bd257930f7d90c99236dd905de5d5f63e9a9"
     },
     {
       "workstream_id": "R:barros-remote-gateway",
@@ -133,7 +139,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-remote-gateway/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "1371d8108c6b3a2f306b889f310e57f53f5b472f"
     },
     {
       "workstream_id": "R:barros-microforge",
@@ -152,7 +159,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-microforge/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "49899275a50fb0d8e6eb9c97e3498ada0975ec8b"
     },
     {
       "workstream_id": "R:chat-first-surface-shell",
@@ -170,7 +178,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/chat-first-surface-shell/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "1aaf9e8da25aa877b6927571a86e2a40c21be810"
     },
     {
       "workstream_id": "R:lex-4i",
@@ -188,7 +197,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/lex-4i/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "08092ff61cdf4cffcf58237733fe9656659d99d8"
     },
     {
       "workstream_id": "R:barros-fieldnote",
@@ -208,7 +218,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-fieldnote/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "c5d598843974a3709da8696a86e2fd32a9fcf0c5"
     },
     {
       "workstream_id": "R:barros-claimsforge",
@@ -227,7 +238,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-claimsforge/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "59c09f7bb14d5ee91bb7175e10230774f3b59d78"
     },
     {
       "workstream_id": "R:barros-realtyforge",
@@ -246,7 +258,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-realtyforge/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "8a7820bca97a42baa2169e60e019e6cfd4018fdf"
     },
     {
       "workstream_id": "R:barros-workforge",
@@ -266,7 +279,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-workforge/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "b2710d11110746dcf9cc1243ca8e6f48956481e8"
     },
     {
       "workstream_id": "R:elite-ai-landing",
@@ -280,7 +294,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/elite-ai-landing"
       ],
-      "source_note": "Earlier opening not recovered; membership only."
+      "source_note": "Opening unavailable; membership verified only.",
+      "readme_blob_sha1": null
     },
     {
       "workstream_id": "R:SV2",
@@ -294,7 +309,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/SV2"
       ],
-      "source_note": "Earlier opening not recovered; membership only."
+      "source_note": "Opening unavailable; membership verified only.",
+      "readme_blob_sha1": null
     },
     {
       "workstream_id": "R:barros-surface",
@@ -312,7 +328,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-surface/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "0f591d158a8c6039b8b2c890af3459dcd314de8a"
     },
     {
       "workstream_id": "R:solace-arroyo",
@@ -330,7 +347,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/solace-arroyo/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "2da1d7b56029f360cdcff6fb6e58dde53d6d57aa"
     },
     {
       "workstream_id": "R:whiteout-beyond-the-ridge",
@@ -347,7 +365,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/whiteout-beyond-the-ridge/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "90a266b6a834f7bbe421bab31a9e045a6eadfefb"
     },
     {
       "workstream_id": "R:frontier-ground",
@@ -364,7 +383,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/frontier-ground/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "b217f2741f4b669d2fb7529943bc267936ade4b7"
     },
     {
       "workstream_id": "R:aether-observatory",
@@ -381,7 +401,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/aether-observatory/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "d57387802f8840f7e36741fb8a7b1288bae184ee"
     },
     {
       "workstream_id": "R:alpine",
@@ -398,7 +419,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/alpine/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "a5a7c436dfd70a7ad96ee370d27df34cc5058b41"
     },
     {
       "workstream_id": "R:barros-spatial",
@@ -416,7 +438,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-spatial/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "8c6fc26fb8895f04d5dfe709ae7f37ab128daf30"
     },
     {
       "workstream_id": "R:barros-spatial-agent-kit",
@@ -434,7 +457,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-spatial-agent-kit/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "5f6faba5773fd76659bcf6c6314bfdce0d7d1674"
     },
     {
       "workstream_id": "R:barros-motionforge",
@@ -451,7 +475,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-motionforge/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "1d72bfb2dec8300edc7e1b330612f43f00a04bfc"
     },
     {
       "workstream_id": "R:barros-renderforge",
@@ -468,7 +493,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-renderforge/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "f44e616bf70a23a169a4f807b9dce9923c8c8eb6"
     },
     {
       "workstream_id": "R:barros-replayforge",
@@ -486,7 +512,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-replayforge/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "0681fb963f6d5398f275cf0a2895cffcd00526a2"
     },
     {
       "workstream_id": "R:barros-worldforge",
@@ -503,7 +530,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-worldforge/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "474613756a8155c7bb8f08807ecb9120a4c91413"
     },
     {
       "workstream_id": "R:barros-lightforge",
@@ -520,7 +548,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-lightforge/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "620ac4374eaaf6458f6da27bd66a68dd7aacbc12"
     },
     {
       "workstream_id": "R:barros-compilerforge",
@@ -538,7 +567,8 @@
       "sources": [
         "https://github.com/Apotheosys1982/barros-compilerforge/blob/main/README.md"
       ],
-      "source_note": "Earlier December 28 README opening record, fresh membership/visibility reconciliation; no fresh full runtime test. Specific pinned receipts where noted."
+      "source_note": "Fresh opening section retrieved December 28; scoped reported documentation; no new full runtime test.",
+      "readme_blob_sha1": "e0c3b15ead03af5d393f373cc1df8bb7f1b4a513"
     }
   ],
   "non_repository": [

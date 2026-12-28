@@ -1,6 +1,7 @@
 # Changelog
 
 ## December 28, 2026 — cumulative evidence reconciliation
+- Reconciled current architecture overview, role definitions, roadmap, assessment skills and Codex handoff; explicit Terminus Intelligence, advisory network, Agent Board, Ledger, Docket and WorkForge states, with no private repository links.
 - Expanded 18 to 22 competencies; distinguished confidential custody from an actual local operational receiving implementation, portable advisory continuity and professional document production. Published only authorized sanitized summary.
 - Established mandatory evidence coverage rule, explicit 30-public and 15 non-repository workstream map, and incomplete-assessment negative control specification; confidential mapping held separately.
 - Updated Preview 4.1 production versus Preview 5 candidate and current ledger source 137 versus released 136. No application, production deployment, or permissions modified. Original Genesis preserved.

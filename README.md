@@ -17,9 +17,9 @@ BARROS is a portfolio of applications, reusable intelligence and an operating me
 
 ## Operating loop
 
-Executive direction → Mission Control specification → authorized commercial or engineering execution → verification → reusable evidence → next executive decision.
+Converse → Conceive → Deliberate → Compile → Dispatch → Execute → Verify → Preserve → Iterate. Natural-language intent becomes a structured machine-to-machine prompt or work order for an authorized receiving agent. A YAML-hierarchical prompt is a machine-consumable representation of intent, not executable code or a permission grant.
 
-The two execution channels are deliberately distinct. TERMINUS handles authorized commercial and administrative work. Codex handles authorized software engineering. Mission Control supports strategy and independent evaluation. John retains final authority. These are organizational roles, not claims that each link is a software API or automatic integration.
+The two execution channels are deliberately distinct. TERMINUS handles authorized commercial and administrative work and executive coordination, including independent engineering acceptance. Codex handles authorized software engineering. Mission Control supports strategy and independent evaluation. John retains final authority. These are organizational roles, not claims that each link is a software API or automatic integration.
 
 ## Current cumulative operating estate
 
@@ -29,12 +29,12 @@ The two execution channels are deliberately distinct. TERMINUS handles authorize
 
 Three commercial engagement models: paid AI implementation and integration, workforce enablement, and continuing fractional AI operations. The shared architecture supports the work without requiring every buyer to adopt every component.
 
-- [WorkForge](https://barros-workforge.netlify.app/): practical AI operator development with configurable synthetic dashboard projects, exercises and standalone exports. Preview 4.1 production; Preview 5 evaluation candidate not promoted; human learner outcomes remain unqualified.
+- [WorkForge](https://barros-workforge.netlify.app/): practical AI operator development with synthetic dashboard examples and standalone exports. Preview 4.1 remains production; the answer-first contextual instructional workspace is under corrective evaluation, not promoted. Human learner outcomes remain unqualified.
 - [RealtyForge](https://barros-realtyforge.netlify.app/): transaction coordination, source-linked dates, document review and conflicts. Synthetic single-profile evaluation.
 - [ClaimsForge](https://barros-claimsforge.netlify.app/): synthetic order discrepancies, OCR, a separate review and approval path.
 - [CognitionForge](https://github.com/Apotheosys1982/barros-cognitionforge): reusable cooperative intelligence runtime; proprietary, public inspection only.
 - [Fieldnote](https://barros-fieldnote.netlify.app/open.html): academic planning, reviewed records and optional local inference.
-- [Engineering Intervention Ledger](https://barros-intervention-ledger.netlify.app/): traceable engineering judgments and corrective procedures; 136 records in v1.4.2, 137 in current source.
+- [Engineering Intervention Ledger](https://barros-intervention-ledger.netlify.app/): traceable engineering judgments and corrective procedures; 136 records in v1.4.2; 139 in current source.
 - [BARROS Surface](https://barros-surface.netlify.app/): reusable presentation standard and review patterns.
 
 Beyond public synthetic demonstrations, separately qualified local confidential evidence receiving and encrypted custody are documented as sanitized skills in the [implementation evidence summary](evidence/SANITIZED-IMPLEMENTATION.md). The [mandatory cumulative assessment standard](governance/ASSESSMENT.md) and [coverage map](evidence/COVERAGE.json) prevent an inventory count from being mistaken for competency coverage.
